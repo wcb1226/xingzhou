@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>登录星舟</title>
+<style>
+*{box-sizing:border-box}body{font:14px "Microsoft YaHei UI",sans-serif;color:#1c332f;margin:0;padding:20px 28px;background:#fafbf9;overflow-y:auto}
+header{display:flex;gap:11px;align-items:center;font-size:19px;font-weight:600;letter-spacing:2px}
+svg{width:35px;height:35px}h1{font-size:24px;margin:16px 0 5px}p{color:#62706d;margin:0 0 12px;line-height:1.6}
+label{display:block;margin-bottom:10px;font-weight:500}input,button{width:100%;border-radius:9px;height:44px;font:inherit}
+input{display:block;border:1px solid #ccd8d4;padding:0 12px;margin-top:7px;background:#fff;outline-offset:3px;outline-color:#08705f}
+button{cursor:pointer;border:0;background:#126758;color:white;font-weight:600;margin:5px 0 6px}button:hover{background:#0b5144}
+button:disabled{opacity:.57}#notice{font-size:13px;color:#98421c}
+input[type=checkbox]{display:inline;width:auto;height:auto;margin-right:6px}.memory{font-size:12px;color:#506462;line-height:1.5}</style>
+<header><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#126758"/><path d="M5 21 Q15 24 30 12 L24 26 Q16 32 5 21" fill="#fff"/><path d="M15 5L17 11L23 13L17 15L15 21L13 15L7 13L13 11Z" fill="#eecc82"/></svg>星舟</header>
+<h1>登录工作台</h1><p>使用独立的星舟账号登录，非公司统一账号</p>
+<form><label>账号<input name="name" autocomplete="username" autofocus required maxlength="120"></label>
+<label>密码<input name="password" type="password" autocomplete="off" required maxlength="512"></label>
+<label class="memory"><input type="checkbox" name="memory">本次启用本机长期记忆（可选），允许受管模型整理当前空间历史。<br>不勾选也能办公。向同事分享经验需另行授权。</label>
+<button type="submit" disabled>进入工作台</button><p id="notice" role="status"></p></form>
+<script src="login.js"></script></html>

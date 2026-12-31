@@ -1,0 +1,11 @@
+anyio>=4,<5
+fastapi>=0.115,<1
+mcp>=1.23,<2
+httpx>=0.28,<1
+httpx-sse==0.4.3
+neo4j>=6,<7
+psycopg[binary]>=3.2,<4
+SQLAlchemy>=2.0,<2.1
+uvicorn>=0.33,<1
+graphiti-core==1.0.1
+argon2-cffi>=25,<26

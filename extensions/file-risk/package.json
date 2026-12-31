@@ -1,0 +1,9 @@
+{
+  "name": "@xingzhou/file-risk",
+  "version": "0.26.0-rc.9",
+  "type": "module",
+  "main": "./index.mjs",
+  "dependencies": {"@shypie_privacy/local-extract":"0.3.0"},
+  "exports": {".":"./index.mjs","./client":"./client.js","./package.json":"./package.json"},
+  "dsh": {"client":{"platform":"web","inject":["@deepseek-ai/dsh-client-ui-conversation"]}}
+}

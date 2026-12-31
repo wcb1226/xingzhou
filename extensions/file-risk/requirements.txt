@@ -1,0 +1,7 @@
+# Install in the supervised Python environment when Office or PDF attachments are enabled.
+python-docx==1.2.0
+openpyxl==3.1.5
+pypdf==6.21.1
+lxml==6.1.1
+et-xmlfile==2.0.0
+typing-extensions==4.16.0
