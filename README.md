@@ -12,11 +12,25 @@
 - 共享云盘上传、人员/分组下载授权、撤销与退组失效；
 - 共享云盘不接入 AI、MCP 或模型检索，不做多人共同编辑。
 
+## Quickstart (English)
+
+Xingzhou is an open-source HR assistant with a focused shared-drive feature: upload a file, choose who can download it, and keep everyone else out. It supports individual and group grants, membership changes, revocation, and version-specific delivery without requiring AI access.
+
+For a practical example, read [the shared-drive demo](docs/DEMO.md). For the roadmap, see [ROADMAP.md](docs/ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md).
+
+Requirements: Python 3.12 with the dependencies in `services/requirements.txt`, and Node.js for the client syntax check.
+
+```powershell
+python -I -B -X utf8 -m unittest discover -s tests -t . -v
+node --check extensions/crew/client.js
+```
+
 ## 当前版本
 
 - RC.15 基线源码：`7d5c0e4`；
 - 共享云盘最终实现：`5ae0cad`；
 - 本目录为脱敏公开快照，不包含内部 Git 历史、公司配置、真实业务数据或生产凭据。
+- 公开仓库与内部 GitLab 分开维护，不做镜像同步，不共用内部资料、账号或提交历史。
 
 **本仓库仍属于隔离验证候选，不是经公司或生产环境验收的正式发行版。**
 

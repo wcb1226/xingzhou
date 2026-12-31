@@ -1,0 +1,25 @@
+name: Bug report
+description: 报告一个可复现的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 版本或提交
+      description: 例如 v0.1.0-alpha 或提交哈希
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 虚构复现步骤
+      description: 请只使用虚构账号和数据，不要附真实员工材料、公司内网地址或凭据。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期与实际行为
+    validations:
+      required: true

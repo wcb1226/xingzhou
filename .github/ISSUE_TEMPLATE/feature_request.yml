@@ -1,0 +1,19 @@
+name: Feature request
+description: 提出一个简单、明确的改进建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 要解决的问题
+      description: 请说明当前做法为什么不够，而不是只写想要的新功能。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议与边界
+      description: 说明最小改进方案，以及不需要增加的复杂功能。
+    validations:
+      required: true
