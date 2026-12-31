@@ -13,9 +13,9 @@
 
 ## 推荐发布顺序
 
-### 第一步：先在项目内发布案例
+### 第一步：先介绍整体，再发布专项案例
 
-在 GitHub 发布 `CASE-STUDY.md`，让别人先看到问题、方案和验证，而不是只看到功能列表。
+先用 README 和使用说明书介绍星舟整体定位，再用 `CASE-STUDY.md` 深入讨论共享云盘模块。不要把一个模块的权限设计当成整个产品的介绍。
 
 ### 第二步：选择一个中文社区
 
@@ -23,13 +23,13 @@
 
 标题建议：
 
-> 共享云盘：人员与分组授权下载的权限边界
+> 星舟：把个人 AI 办公、组织经验与知识协同连成一套系统
 
-正文使用 `PRESS-KIT.md` 的中文摘要，并链接技术案例。结尾不要要求 Star，改为征求以下反馈：
+正文使用 `PRESS-KIT.md` 的中文摘要，并链接 README 和使用说明书。共享云盘技术案例作为后续专项内容。结尾不要要求 Star，改为征求以下反馈：
 
-- 新成员继承和退组立即失效是否符合你的预期？
-- 指定版本交付与共享当前版本是否应该分开？
-- 你是否需要这种不接 AI 的轻量共享云盘？
+- 个人记忆、组织经验与正式制度的分层是否符合你的使用习惯？
+- 经验先形成私稿、本人同意后再分享的流程是否合理？
+- 指定版本交付与共享云盘当前分组授权的规则是否清楚？
 
 ### 第三步：选择一个英文社区
 
@@ -37,11 +37,11 @@
 
 标题建议：
 
-> A focused shared-drive permission model: user/group download grants without AI
+> Xingzhou: personal AI office work with organizational knowledge and file collaboration
 
 正文使用下面的英文草稿：
 
-> I built a small shared-drive feature for a real permission problem: upload a file, choose who can download it, and keep everyone else out. It supports individual and group grants, live group membership changes, revocation, and version-specific delivery. Direct group grants follow current membership; message deliveries retain their original snapshot. Each download chunk is authorized on the server, and no AI or public link is required. I wrote up the design and 11 permission tests here: https://github.com/wcb1226/xingzhou/blob/main/docs/CASE-STUDY.md. Feedback on the permission model is welcome.
+> I built Xingzhou as an HR workspace that connects personal AI office work with organizational knowledge and file collaboration. It supports document work, layered project and personal memory, consented experience sharing, source-based policy retrieval, version-specific delivery, and departmental shared files. Its shared-drive module adds user/group download grants and server-side revocation without sending uploaded files to AI. The repository includes a user guide and 11 tests for that module: https://github.com/wcb1226/xingzhou. This is an isolated validation candidate, and feedback on the overall workflow or module boundaries is welcome.
 
 ### 第四步：根据反馈处理
 

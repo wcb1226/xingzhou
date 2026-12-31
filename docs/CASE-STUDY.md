@@ -1,10 +1,12 @@
 # 共享云盘：人员与分组授权下载的权限边界
 
-> 本文可单独作为技术分享，不要求读者先了解星舟。
+> 本文是星舟文件协作模块的技术案例，不代表星舟的全部功能。星舟的整体定位是个人 AI 办公助手与组织经验、知识、文件协同平台。
 
-## 核心竞争力：把“谁能下载”做成精确、可撤销的权限
+## 模块要解决的问题：从单次交付到持续下载授权
 
-本产品的核心不是“个人有一个 AI 助手”，而是**上传后按人员或分组精确授权下载**：
+星舟的个人办公、项目记忆、经验复用和制度检索有各自的使用流程。共享云盘只聚焦文件协作中的一个具体问题：**上传后，哪些人员或分组可以下载，权限如何随成员关系变化。**
+
+这个模块需要准确处理：
 
 - 被授权的人可以下载，未授权的人不能下载；
 - 新加入授权分组的成员可以下载既有文件；
@@ -12,13 +14,7 @@
 - 上传者退组不会误撤销整个分组的访问；
 - 消息指定版本交付与直接云盘授权互不混淆。
 
-这就是它与普通个人云盘、群文件或公共下载链接的区别：**共享的重点不是把文件放出去，而是把下载权限控制准确。**
-
-## 与个人云盘的区别
-
-个人云盘解决的是“我的文件放在哪里、如何保存和找回”。共享云盘解决的是“哪些人可以下载哪些文件，以及这种权限如何变化”。
-
-一个常见模型是：上传者把文件的某个版本分享给个人或分组，接收人获得只读链接。它能解决单次交付，却不能自然回答下面几个问题：
+指定版本交付解决“把哪一版交给谁”，直接云盘授权则解决“当前哪些人可以持续下载”。两者需要同时保留，又不能混用权限规则：
 
 - 新加入分组的人能否下载既有文件？
 - 退组后是否立即停止下载？
@@ -26,7 +22,7 @@
 - 上传者撤权后，旧链接是否还能下载？
 - 是否把文件自动交给 AI 或公共索引？
 
-星舟这次只解决一个明确需求：**上传后，由上传者限定可下载人员或分组；被授权者下载，未授权者拒绝，不接 AI。**
+因此，本模块的实现目标是：**上传后，由上传者限定可下载人员或分组；被授权者下载，未授权者拒绝，共享云盘本身不接 AI。**
 
 ## 设计：保留简单，不把问题复杂化
 
@@ -95,11 +91,11 @@
 6. 上传者退组不撤销；
 7. 组织账号停用失效；
 8. 消息指定版本快照不变；
-9. 页面权限文案与行为一致；
-10. 无新增 AI/MCP 接口；
-11. 客户端语法检查。
+9. 分组成员关系消息与实时访问一致；
+10. 页面权限文案与行为一致；
+11. 共享云盘不新增 AI/MCP 下载接口。
 
-这些测试证明权限行为，不证明生产容量、真实 WeKnora 性能或真实员工体验。
+客户端另通过 `node --check extensions/crew/client.js` 语法检查。这些测试证明共享云盘模块的权限行为，不证明整个产品已经完成真实模型、生产容量、真实 WeKnora 性能或真实员工体验验收。
 
 ## 当前限制
 
@@ -110,7 +106,7 @@
 
 ## English summary
 
-This case study describes a focused shared-drive permission model: upload a file, then allow selected users or groups to download it while everyone else is denied. Direct group grants follow current membership, while message deliveries retain their original recipient snapshot. Every download chunk is authorized on the server, owner departure does not accidentally revoke group access, and no AI or public link is required.
+Within Xingzhou's broader personal AI office and organizational knowledge system, this case study covers only the shared-drive module. A user uploads a file and allows selected users or groups to download it while everyone else is denied. Direct group grants follow current membership, while message deliveries retain their original recipient snapshot. Every download chunk is authorized on the server, owner departure does not accidentally revoke group access, and this module does not send uploaded files to AI.
 
 ## 可继续讨论的问题
 

@@ -1,22 +1,29 @@
 # Xingzhou · 人力智能体与知识库
 
-![星舟共享云盘：上传后按人员或分组授权下载](docs/social-preview.svg)
+![星舟：个人 AI 办公、组织知识与文件协作](docs/social-preview.svg)
 
 > 第一次接触星舟？请先阅读[使用说明书](docs/USER-GUIDE.md)和[共享云盘技术案例](docs/CASE-STUDY.md)。
 
-面向人力资源办公协同的个人开源项目，包含 RC.15 产品源码，以及一个简化共享云盘实现：上传文件后，可以限定哪些人员或分组能够下载。
+星舟是一套面向 HR 团队的“个人 AI 办公助手＋组织经验与知识协同平台”。它以统一的 AI 办公入口帮助员工处理文档、保持项目连续性，再把经本人同意分享的经验、正式制度、文件交付和部门公共资料连接起来。
+
+共享云盘是其中的文件协作模块，支持上传后按人员或分组授权下载。它是 RC.15 本轮新增的重要能力，但不代表星舟的全部功能。
 
 ## 功能范围
 
-- 个人办公、文件处理、工作记录和项目记忆；
-- 经验私稿、授权分享、组织知识检索与原文回查；
-- 指定版本的文件交付、收件确认和办结状态；
-- 共享云盘上传、人员/分组下载授权、撤销与退组失效；
-- 共享云盘不接入 AI、MCP 或模型检索，不做多人共同编辑。
+- 统一 AI 办公入口、文档处理、敏感信息提示和额度管理；
+- 个人工作空间、项目隔离、短期与长期记忆；
+- 经验私稿、本人授权分享、组织知识检索与原文回查；
+- 指定版本的文件交付、收件确认、办结状态、工作记录与周期报告；
+- 部门共享文件库、人员/分组下载授权、撤销与退组失效；
+- 后续通过 DSH 插件连接人力信息平台，先查询汇总，再评估流程自动化。**这是规划方向，不是当前已接通的功能。**
+
+共享云盘模块本身不接入 AI、MCP 或模型检索，不做多人共同编辑。
 
 ## Quickstart (English)
 
-Xingzhou is an open-source HR assistant with a focused shared-drive feature: upload a file, choose who can download it, and keep everyone else out. It supports individual and group grants, membership changes, revocation, and version-specific delivery without requiring AI access.
+Xingzhou is an open-source HR workspace that combines a personal AI office assistant with organizational knowledge and file collaboration. It helps employees handle documents, continue projects with layered memory, reuse consented experience, retrieve trusted policies with sources, and deliver specific file versions with clear status.
+
+Its shared-drive module adds individual and group download grants, live membership changes, and revocation. The module itself does not send uploaded files to AI. Connecting HR platforms through DSH plugins is a future direction, not a capability already included in this snapshot.
 
 For a practical example, read [the shared-drive demo](docs/DEMO.md) and [technical case study](docs/CASE-STUDY.md). For the roadmap, see [ROADMAP.md](docs/ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md). For the ethical outreach plan, see [OUTREACH-PLAN.md](docs/OUTREACH-PLAN.md).
 
@@ -49,7 +56,7 @@ node --check extensions/crew/client.js
 | `tests/` | 共享云盘权限与界面测试 |
 | `docs/` | 公开使用和参考文档 |
 
-## 共享云盘权限规则
+## 文件协作模块：共享云盘权限规则
 
 - 上传后默认仅上传者可下载；
 - 可授权指定人员或分组；

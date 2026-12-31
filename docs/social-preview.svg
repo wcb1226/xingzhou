@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">星舟：上传后按人员或分组授权下载</title>
-  <desc id="desc">共享云盘、个人办公和组织知识协同，不接 AI。</desc>
+  <title id="title">星舟：人力智能体与知识库</title>
+  <desc id="desc">个人 AI 办公、组织经验与知识协同、文件交付和共享云盘。</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b4f48"/>
@@ -10,19 +10,19 @@
   <rect width="1200" height="630" rx="32" fill="url(#bg)"/>
   <g font-family="Microsoft YaHei, sans-serif">
     <text x="80" y="105" fill="#d6f7f0" font-size="28" font-weight="600">XINGZHOU · OPEN SOURCE</text>
-    <text x="80" y="185" fill="#ffffff" font-size="58" font-weight="800">星舟 · 共享云盘</text>
-    <text x="80" y="245" fill="#d6f7f0" font-size="30">上传后按人员或分组授权下载</text>
+    <text x="80" y="185" fill="#ffffff" font-size="58" font-weight="800">星舟 · 人力智能体与知识库</text>
+    <text x="80" y="245" fill="#d6f7f0" font-size="30">个人 AI 办公入口＋组织经验、知识与文件协同</text>
     <g font-size="25" font-weight="600">
       <rect x="80" y="315" width="285" height="150" rx="18" fill="#ffffff" fill-opacity=".13" stroke="#ffffff" stroke-opacity=".28"/>
-      <text x="110" y="365" fill="#ffffff">① 上传文件</text>
-      <text x="110" y="415" fill="#d6f7f0" font-size="22">默认仅本人可下载</text>
+      <text x="110" y="365" fill="#ffffff">① 个人办公与记忆</text>
+      <text x="110" y="415" fill="#d6f7f0" font-size="22">文档处理 · 项目连续</text>
       <rect x="458" y="315" width="285" height="150" rx="18" fill="#ffffff" fill-opacity=".13" stroke="#ffffff" stroke-opacity=".28"/>
-      <text x="488" y="365" fill="#ffffff">② 授权人员/分组</text>
-      <text x="488" y="415" fill="#d6f7f0" font-size="22">当前成员关系生效</text>
+      <text x="488" y="365" fill="#ffffff">② 经验与可信知识</text>
+      <text x="488" y="415" fill="#d6f7f0" font-size="22">本人分享 · 原文回查</text>
       <rect x="836" y="315" width="285" height="150" rx="18" fill="#ffffff" fill-opacity=".13" stroke="#ffffff" stroke-opacity=".28"/>
-      <text x="866" y="365" fill="#ffffff">③ 下载与撤权</text>
-      <text x="866" y="415" fill="#d6f7f0" font-size="22">未授权请求拒绝</text>
+      <text x="866" y="365" fill="#ffffff">③ 文件协作与云盘</text>
+      <text x="866" y="415" fill="#d6f7f0" font-size="22">版本交付 · 授权下载</text>
     </g>
-    <text x="80" y="555" fill="#d6f7f0" font-size="24">不接 AI · 不做公共链接 · 不替代真实服务器验收</text>
+    <text x="80" y="555" fill="#d6f7f0" font-size="24">后续连接人力平台 · 当前为隔离验证候选</text>
   </g>
 </svg>
