@@ -1,0 +1,25 @@
+# Optional companion for a *new* WeKnora v0.9.1 project with the qdrant profile.
+# Merge after the upstream compose file and the RC.13 graph override.
+# Use an isolated host/network. Never apply to an existing data volume.
+services:
+  app:
+    environment:
+      RETRIEVE_DRIVER: qdrant
+      QDRANT_HOST: qdrant
+      QDRANT_PORT: "6334"
+      QDRANT_COLLECTION: xz_p089
+      QDRANT_USE_TLS: "false"
+      QDRANT_API_KEY: ${XZ_INDEX_PASSWORD:?missing isolated index secret}
+    depends_on:
+      qdrant:
+        condition: service_started
+  qdrant:
+    image: qdrant/qdrant:v1.16.2
+    ports: !override []
+    environment:
+      QDRANT__SERVICE__API_KEY: ${XZ_INDEX_PASSWORD:?missing isolated index secret}
+      QDRANT__TELEMETRY_DISABLED: "true"
+    volumes: !override
+      - xz-p089-index:/qdrant/storage
+volumes:
+  xz-p089-index:

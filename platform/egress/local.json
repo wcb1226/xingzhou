@@ -1,0 +1,11 @@
+{
+  "release": "1.0.0-rc.15",
+  "environment": "synthetic-only",
+  "model": "deepseek-flash",
+  "external_requests": 0,
+  "max_output": 1000000,
+  "context": 1000000,
+  "pricing": {"version": "simulation-only", "input":0, "output":0, "cache":0},
+  "all": {"parallel":4, "requests":null, "amount":0},
+  "member": {"parallel":2, "requests":null, "amount":0}
+}

@@ -1,0 +1,39 @@
+# Merge with a matching, isolated WeKnora v0.9.3 Compose deployment, profile neo4j.
+# Requires !override support. No start command, credentials or live volumes are bundled.
+services:
+  app:
+    image: wechatopenai/weknora-app:v0.9.3@sha256:2d702f580a7e757ff69e8b4a26b43a00fd2e970b83d2a84743b81a661b9fc418
+    environment:
+      NEO4J_ENABLE: "true"
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USERNAME: neo4j
+      NEO4J_PASSWORD: ${XZ_GRAPH_PASSWORD:?missing native graph secret}
+  neo4j:
+    image: neo4j:2025.10.1
+    ports: !override []
+    environment: !override
+      NEO4J_AUTH: neo4j/${XZ_GRAPH_PASSWORD:?missing native graph secret}
+      NEO4J_dbms_security_procedures_allowlist: "apoc.*"
+    volumes: !override
+      - xz-wk-graph:/data
+      - ${XZ_APOC_JAR:?supply approved matching APOC Core}:/plugins/apoc.jar:ro
+  xz-dependencies:
+    image: neo4j:2025.10.1
+    environment:
+      NEO4J_AUTH: neo4j/${XZ_DEP_PASSWORD:?missing dependency graph secret}
+    volumes:
+      - xz-dependencies:/data
+    networks: [WeKnora-network]
+  xz-governance:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: xz_bootstrap
+      POSTGRES_DB: xz_authority
+      POSTGRES_PASSWORD: ${XZ_PG_PASSWORD:?missing bootstrap secret}
+    volumes:
+      - xz-governance:/var/lib/postgresql/data
+    networks: [WeKnora-network]
+volumes:
+  xz-wk-graph:
+  xz-dependencies:
+  xz-governance:
