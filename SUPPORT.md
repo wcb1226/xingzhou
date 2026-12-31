@@ -5,6 +5,7 @@
 请先阅读：
 
 - [使用说明书](docs/USER-GUIDE.md)
+- [完整业务链演示](docs/PRODUCT-DEMO.md)
 - [共享云盘演示](docs/DEMO.md)
 - [Roadmap](docs/ROADMAP.md)
 

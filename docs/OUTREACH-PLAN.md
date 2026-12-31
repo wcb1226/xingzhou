@@ -1,74 +1,69 @@
 # 开源传播执行计划
 
-目标不是刷 Star，而是让有同类需求的人能复现、评价和贡献。每次只在一个社区发布一次，先收集真实反馈，再决定下一步。
+目标是让有同类需求的人理解、复现和讨论星舟，而不是用重复发布换取 Star。当前先完成两轮内容准备，实际发帖前仍需作者确认。
 
 ## 已准备好的材料
 
 - 项目主页：https://github.com/wcb1226/xingzhou
-- 技术案例：[CASE-STUDY.md](CASE-STUDY.md)
-- 使用说明书：[USER-GUIDE.md](USER-GUIDE.md)
-- 虚构演示：[DEMO.md](DEMO.md)
-- 英文 Quickstart：README 中的英文段落
-- 预发布版本：`v0.1.0-alpha`
+- [3 分钟完整业务链演示](PRODUCT-DEMO.md)：个人办公、记忆、经验、制度、文件交付与共享云盘；
+- [使用说明书](USER-GUIDE.md)；
+- [共享云盘技术案例](CASE-STUDY.md)与[专项演示](DEMO.md)；
+- [掘金中文发文稿](OUTREACH-ZH.md)；
+- [DEV Community 英文发文稿](OUTREACH-EN.md)；
+- 预发布版本：`v0.1.0-alpha`。
 
-## 推荐发布顺序
+## 两个拟发布渠道
 
-### 第一步：先介绍整体，再发布专项案例
+### 1. 掘金：中文整体介绍
 
-先用 README 和使用说明书介绍星舟整体定位，再用 `CASE-STUDY.md` 深入讨论共享云盘模块。不要把一个模块的权限设计当成整个产品的介绍。
+标题：**星舟：如何连接个人 AI 办公、组织经验与可信知识库**
 
-### 第二步：选择一个中文社区
+正文使用 [OUTREACH-ZH.md](OUTREACH-ZH.md)，重点介绍整体业务链、记忆分层和虚构案例。共享云盘作为其中一环，不再代替整个产品。
 
-可选方向：掘金、InfoQ、开源中国或相关技术群。只发一篇，不重复刷屏。
+### 2. DEV Community：英文技术设计
 
-标题建议：
+标题：**Separating personal memory from organizational knowledge in an AI office workspace**
 
-> 星舟：把个人 AI 办公、组织经验与知识协同连成一套系统
+正文使用 [OUTREACH-EN.md](OUTREACH-EN.md)，重点讨论个人记忆、组织知识和文件权限的边界。它不是中文稿的逐句翻译。
 
-正文使用 `PRESS-KIT.md` 的中文摘要，并链接 README 和使用说明书。共享云盘技术案例作为后续专项内容。结尾不要要求 Star，改为征求以下反馈：
+## 发布前的硬性确认
 
-- 个人记忆、组织经验与正式制度的分层是否符合你的使用习惯？
-- 经验先形成私稿、本人同意后再分享的流程是否合理？
-- 指定版本交付与共享云盘当前分组授权的规则是否清楚？
+每次发布前由作者确认：
 
-### 第三步：选择一个英文社区
+1. 目标社区和最终正文；
+2. 发布时重新核对社区对自我推广、外部链接和署名的规则；
+3. 使用作者自己的账号，不代作者注册账号或绕过社区限制；
+4. 一次只发一个渠道，观察反馈后再决定下一次发布；
+5. 文中保留虚构示例和当前验证边界，不宣称生产可用或已有员工采用。
 
-可选方向：Reddit 的 selfhosted/self-hosting 或相关开源讨论区。
+**在作者明确确认前，不对外发布这些稿件。**
 
-标题建议：
+## 发布后的处理
 
-> Xingzhou: personal AI office work with organizational knowledge and file collaboration
+- 使用问题：补充 README、使用说明或 FAQ；
+- 权限与记忆边界问题：用代码、演示和测试回答，不扩大证据；
+- 愿意试用的读者：提供虚构演示和可复现测试，不提供真实公司数据或账号；
+- 同类问题反复出现：修正文档入口，不重复发新帖；
+- 有实质改进后：再考虑新的版本说明，不为制造话题而刷版本号。
 
-正文使用下面的英文草稿：
+## 衡量方式
 
-> I built Xingzhou as an HR workspace that connects personal AI office work with organizational knowledge and file collaboration. It supports document work, layered project and personal memory, consented experience sharing, source-based policy retrieval, version-specific delivery, and departmental shared files. Its shared-drive module adds user/group download grants and server-side revocation without sending uploaded files to AI. The repository includes a user guide and 11 tests for that module: https://github.com/wcb1226/xingzhou. This is an isolated validation candidate, and feedback on the overall workflow or module boundaries is welcome.
+每周查看 GitHub `Insights → Traffic` 和社区反馈，重点区分：
 
-### 第四步：根据反馈处理
+| 信号 | 优先动作 |
+|---|---|
+| 有访问、没有 Clone | 改完整演示和 Quickstart，检查读者能否快速理解价值 |
+| 有 Clone、没有反馈 | 检查运行成本和故障排查说明 |
+| 反复出现同类问题 | 补 FAQ、图示或概念解释 |
+| 出现具体设计讨论 | 在同一主题上补充下一篇技术内容 |
 
-- 有人问使用问题：优先补充 README/FAQ；
-- 有人质疑权限语义：用真实代码和测试回答，不夸大结论；
-- 有人愿意试用：提供虚构演示，不提供真实数据或公司账号；
-- 有重复问题：合并到 FAQ，不重复发新帖。
+Star 可以作为结果之一，但 Clone、Issue、复现反馈和持续回访更能说明项目是否真正吸引了目标用户。
 
 ## 不做什么
 
-- 不买星、不刷账号、不要求互赞；
-- 不在无关社区重复发同一个链接；
-- 不冒充用户注册社群账号或发广告；
-- 不公开公司内网、员工信息、真实业务数据或生产凭据；
-- 不把社区反馈写成生产验收或员工认可。
-
-## 衡量指标
-
-每周在 GitHub `Insights → Traffic` 查看：
-
-- 独立访客与来源；
-- Clone 数量；
-- Issue 和试用反馈；
-- README 是否解决了读者问题。
-
-如果阅读多而反馈少，优先改进演示和文档，而不是增加广告频次。
-
-## 真正发布前的确认
-
-每次发布前仍需确认：目标社区、最终文案和是否需要使用个人账号。未经确认不代发。
+- 不买 Star、不刷账号、不要求互赞；
+- 不在无关社区重复发布同一个链接；
+- 不冒充作者注册账号或发布广告；
+- 不公开真实员工数据、内部地址、生产配置或凭据；
+- 不把社区反馈写成生产验收或员工认可；
+- 不把共享云盘模块测试写成整个产品的端到端验证。

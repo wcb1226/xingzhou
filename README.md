@@ -2,7 +2,7 @@
 
 ![星舟：个人 AI 办公、组织知识与文件协作](docs/social-preview.svg)
 
-> 第一次接触星舟？请先阅读[使用说明书](docs/USER-GUIDE.md)和[共享云盘技术案例](docs/CASE-STUDY.md)。
+> 第一次接触星舟？请先阅读[使用说明书](docs/USER-GUIDE.md)和 [3 分钟完整业务链演示](docs/PRODUCT-DEMO.md)。共享云盘专项见[技术案例](docs/CASE-STUDY.md)。
 
 星舟是一套面向 HR 团队的“个人 AI 办公助手＋组织经验与知识协同平台”。它以统一的 AI 办公入口帮助员工处理文档、保持项目连续性，再把经本人同意分享的经验、正式制度、文件交付和部门公共资料连接起来。
 
@@ -19,13 +19,19 @@
 
 共享云盘模块本身不接入 AI、MCP 或模型检索，不做多人共同编辑。
 
+## 演示与验证入口
+
+- **先理解整体产品**：阅读[完整业务链演示](docs/PRODUCT-DEMO.md)，看个人办公、项目记忆、经验私稿、制度检索、文件交付与共享云盘如何衔接。它是虚构产品演示，不是员工案例或生产验收记录。
+- **独立验证共享云盘模块**：运行下方测试命令，可复现该模块的 11 项权限测试和客户端语法检查，不能据此推断整个产品已通过真实模型或生产验收。
+- **验证完整部署**：按[使用说明书](docs/USER-GUIDE.md)准备数据组件、HTTPS、模型网关和备份恢复，再分别验收真实模型、实机安装、桌面沙盒、WPS 和业务并发。当前公开快照不是一键安装包。
+
 ## Quickstart (English)
 
 Xingzhou is an open-source HR workspace that combines a personal AI office assistant with organizational knowledge and file collaboration. It helps employees handle documents, continue projects with layered memory, reuse consented experience, retrieve trusted policies with sources, and deliver specific file versions with clear status.
 
 Its shared-drive module adds individual and group download grants, live membership changes, and revocation. The module itself does not send uploaded files to AI. Connecting HR platforms through DSH plugins is a future direction, not a capability already included in this snapshot.
 
-For a practical example, read [the shared-drive demo](docs/DEMO.md) and [technical case study](docs/CASE-STUDY.md). For the roadmap, see [ROADMAP.md](docs/ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md). For the ethical outreach plan, see [OUTREACH-PLAN.md](docs/OUTREACH-PLAN.md).
+For an end-to-end fictional workflow, read [the product walkthrough](docs/PRODUCT-DEMO.md). For the shared-drive module, see [its demo](docs/DEMO.md) and [technical case study](docs/CASE-STUDY.md). For the roadmap, see [ROADMAP.md](docs/ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md). For the ethical outreach plan, see [OUTREACH-PLAN.md](docs/OUTREACH-PLAN.md).
 
 Requirements: Python 3.12 with the dependencies in `services/requirements.txt`, and Node.js for the client syntax check.
 
