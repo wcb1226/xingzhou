@@ -1,6 +1,8 @@
 # Xingzhou · 人力智能体与知识库
 
-> 第一次接触星舟？请先阅读[使用说明书](docs/USER-GUIDE.md)。
+![星舟共享云盘：上传后按人员或分组授权下载](docs/social-preview.svg)
+
+> 第一次接触星舟？请先阅读[使用说明书](docs/USER-GUIDE.md)和[共享云盘技术案例](docs/CASE-STUDY.md)。
 
 面向人力资源办公协同的个人开源项目，包含 RC.15 产品源码，以及一个简化共享云盘实现：上传文件后，可以限定哪些人员或分组能够下载。
 
@@ -16,7 +18,7 @@
 
 Xingzhou is an open-source HR assistant with a focused shared-drive feature: upload a file, choose who can download it, and keep everyone else out. It supports individual and group grants, membership changes, revocation, and version-specific delivery without requiring AI access.
 
-For a practical example, read [the shared-drive demo](docs/DEMO.md). For the roadmap, see [ROADMAP.md](docs/ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md).
+For a practical example, read [the shared-drive demo](docs/DEMO.md) and [technical case study](docs/CASE-STUDY.md). For the roadmap, see [ROADMAP.md](docs/ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md). For the ethical outreach plan, see [OUTREACH-PLAN.md](docs/OUTREACH-PLAN.md).
 
 Requirements: Python 3.12 with the dependencies in `services/requirements.txt`, and Node.js for the client syntax check.
 
